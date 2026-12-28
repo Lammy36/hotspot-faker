@@ -19,3 +19,10 @@ remain open while the local-only hotspot is in use; stopping the hotspot or
 closing the app releases it.
 
 The project uses Android Gradle Plugin 8.7.3, Kotlin 2.0.21, and compile SDK 35.
+
+## Download the APK
+
+The [Build Android APK workflow](https://github.com/Lammy36/hotspot-faker/actions/workflows/build-apk.yml)
+produces an installable debug APK. Open the latest successful run and download
+the `hotspot-faker-debug-apk` artifact. On the phone, open the downloaded APK
+and approve installation when Android prompts you.
